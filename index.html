@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snack Bites by Sunita's Kitchen — Nerul West, Navi Mumbai</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <meta name="description" content="Snack Bites by Sunita's Kitchen in Nerul West, Navi Mumbai — Freshly made Veg &amp; Non-Veg burgers, Mumbai snacks, wraps, pan pizzas, wings, momos, and thick shakes in INR." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Titan+One&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="intro-pizza-curtain" id="intro-pizza-curtain" aria-hidden="true">
+    <div class="intro-color-bloom" id="intro-color-bloom"></div>
+    <div class="intro-pizza-wheel" id="intro-pizza-wheel">
+      <div class="pizza-wedge wedge-0"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-1"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-2"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-3"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-4"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-5"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-6"><img src="whole-pizza.jpg" alt="" /></div>
+      <div class="pizza-wedge wedge-7"><img src="whole-pizza.jpg" alt="" /></div>
+    </div>
+  </div>
+
+    <div class="paper-grain-overlay" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <filter id="paper-noise">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#paper-noise)" />
+    </svg>
+  </div>
+
+    <div class="top-marquee" role="region" aria-label="Promotions and Updates">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>FRESH OFF THE TAWA &amp; GRILL IN NERUL WEST</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span>USE CODE <strong>SNACK10</strong> FOR 10% OFF ORDERS ABOVE ₹299</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span>100% HYGIENIC SEPARATE VEG &amp; NON-VEG KITCHENS</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+        <span>SHAKES &bull; BURGERS &bull; VADA PAV &bull; MOMOS &bull; PIZZAS</span>
+        <span class="marquee-dot" aria-hidden="true"></span>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span>FRESH OFF THE TAWA &amp; GRILL IN NERUL WEST</span>
+        <span class="marquee-dot"></span>
+        <span>USE CODE <strong>SNACK10</strong> FOR 10% OFF ORDERS ABOVE ₹299</span>
+        <span class="marquee-dot"></span>
+        <span>100% HYGIENIC SEPARATE VEG &amp; NON-VEG KITCHENS</span>
+        <span class="marquee-dot"></span>
+        <span>SHAKES &bull; BURGERS &bull; VADA PAV &bull; MOMOS &bull; PIZZAS</span>
+        <span class="marquee-dot"></span>
+      </div>
+    </div>
+  </div>
+
+    <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="Snack Bites by Sunita's Kitchen Home" title="Refresh Snack Bites">
+        <img src="logo.jpg" alt="Snack Bites by Sunita's Kitchen Logo" class="brand-logo-img" />
+        <span class="brand-text">
+          <span class="brand-name-row">
+            <span class="brand-name">Snack Bites</span>
+            <span class="pulse-dot header-status-dot" aria-hidden="true"></span>
+          </span>
+          <span class="brand-tag">by Sunita's Kitchen &bull; Nerul</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#menu">Menu</a>
+        <a href="#combos">Combos</a>
+        <a href="#story">Hygiene &amp; Kitchen</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="veg-quick-toggle" id="header-veg-toggle" aria-pressed="false" title="Show Pure Veg items only">
+          <span class="diet-icon diet-veg" aria-hidden="true"><span></span></span>
+          <span>Pure Veg</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="cart-open-btn" aria-label="Open order bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+        <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#menu">Menu</a>
+      <a href="#combos">Combos</a>
+      <a href="#story">Hygiene &amp; Kitchen</a>
+      <a href="#visit">Visit Us</a>
+    </div>
+  </header>
+
+  <main id="top">
+        <section class="hero" id="hero-section">
+            <div class="hero-parallax-cluster" aria-hidden="true">
+        <div class="parallax-floater floater-tl" data-parallax-speed="-90">
+          <img src="vada-pav.jpg" alt="Mumbai Vada Pav" />
+          <div class="floater-meta">
+            <strong>Mumbai Vada Pav</strong>
+            <span>₹35 &bull; Hot &amp; Crispy</span>
+          </div>
+        </div>
+
+        <div class="parallax-floater floater-tr" data-parallax-speed="-150">
+          <img src="pan-pizza.jpg" alt="Tandoori Paneer Pan Pizza" />
+          <div class="floater-meta">
+            <strong>Pan Pizza</strong>
+            <span>₹179+ &bull; Melty</span>
+          </div>
+        </div>
+
+        <div class="parallax-floater floater-bl" data-parallax-speed="-60">
+          <img src="milkshake.jpg" alt="Belgian Choco Shake" />
+          <div class="floater-meta">
+            <strong>Belgian Choco Shake</strong>
+            <span>₹119 &bull; Thick &amp; Chilled</span>
+          </div>
+        </div>
+
+        <div class="parallax-floater floater-br" data-parallax-speed="-180">
+          <img src="momos.jpg" alt="Crispy Tandoori Momos" />
+          <div class="floater-meta">
+            <strong>Tandoori Momos</strong>
+            <span>₹129 &bull; 6 pcs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-focal">
+        <div class="hero-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Hygienic Kitchen &bull; Sector 10, Nerul West
+        </div>
+        <h1 class="hero-title">
+          Homemade Heart.<br />
+          <span class="highlight-warm">Street-Style Crunch.</span><br />
+          Served Fresh.
+        </h1>
+        <p class="hero-subtitle">
+          Welcome to <strong>Snack Bites by Sunita's Kitchen</strong> — Nerul's favourite spot for crispy Mumbai snacks, juicy Veg &amp; Non-Veg burgers, pan pizzas, tandoori momos, and thick shakes made in <strong>separate hygienic kitchens</strong>.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#menu" class="btn btn-primary"><span>Explore 30+ Dishes</span></a>
+          <a href="#visit" class="btn btn-secondary"><span>Visit Us in Nerul</span></a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>₹35+</strong>
+            <span>Honest local prices</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>30 Dishes</strong>
+            <span>Veg &amp; Non-Veg menu</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>7 Shakes</strong>
+            <span>Choco, Oreo, Mango &amp; more</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="zoom-showcase-section" id="zoom-showcase-pin" aria-label="Featured Kitchen Highlight">
+      <div class="zoom-exterior-sticker sticker-tl" aria-hidden="true">
+        <span class="pill-tag pill-sage">Hygienic Veg Zone</span>
+      </div>
+      <div class="zoom-exterior-sticker sticker-tr" aria-hidden="true">
+        <span class="pill-tag pill-honey">Nerul Favourite</span>
+      </div>
+      <div class="zoom-exterior-sticker sticker-bl" aria-hidden="true">
+        <span class="pill-tag pill-terracotta">₹159 &bull; Freshly Grilled</span>
+      </div>
+      <div class="zoom-exterior-sticker sticker-br" aria-hidden="true">
+        <span class="pill-tag pill-berry">Zero Shortcuts</span>
+      </div>
+
+      <div class="zoom-frame" id="zoom-frame">
+        <img src="cheeseburger.jpg" alt="Crispy Paneer Smash Burger" />
+        <div class="zoom-frame-scrim"></div>
+        <div class="zoom-frame-caption">
+          <div class="showcase-top">
+            <span class="showcase-badge">Nerul Favourite</span>
+            <span class="diet-icon diet-veg" aria-hidden="true"><span></span></span>
+          </div>
+          <h2>Crispy Paneer Smash</h2>
+          <p>Spiced cottage cheese, melted cheddar &amp; house mint-mayo — ₹159</p>
+        </div>
+      </div>
+    </section>
+
+        <div class="main-story-wrapper" id="main-story-wrapper">
+
+            <section class="highlights-strip" aria-label="Kitchen Promises">
+        <div class="container highlights-grid">
+          <div class="highlight-box hygiene-highlight branch-card" data-branch="left">
+            <span class="highlight-icon green-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </span>
+            <div>
+              <h3>Separate Veg &amp; Non-Veg</h3>
+              <p>Green-coded grills, tawas, and utensils for 100% hygienic prep.</p>
+            </div>
+          </div>
+          <div class="highlight-box branch-card" data-branch="right">
+            <span class="highlight-icon warm-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </span>
+            <div>
+              <h3>Freshly Made to Order</h3>
+              <p>Cooked hot when you order — homemade care in every bite.</p>
+            </div>
+          </div>
+          <div class="highlight-box branch-card" data-branch="left">
+            <span class="highlight-icon warm-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12"/>
+                <path d="M6 8h12"/>
+                <path d="m6 13 8.5 8"/>
+                <path d="M6 13h3"/>
+                <path d="M9 13c6.667 0 6.667-10 0-10"/>
+              </svg>
+            </span>
+            <div>
+              <h3>Pocket-Friendly INR</h3>
+              <p>Quick bites starting at ₹35 with transparent GST billing.</p>
+            </div>
+          </div>
+          <div class="highlight-box branch-card" data-branch="right">
+            <span class="highlight-icon warm-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <h3>Right in Nerul West</h3>
+              <p>Sector 10, Mata Amritanandamayi Marg — Dine-in &amp; Takeaway.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+            <section class="menu-section" id="menu">
+        <div class="container">
+          <div class="section-header menu-split-header">
+            <div data-branch="left">
+              <span class="section-eyebrow">Sunita's Kitchen Menu</span>
+              <h2 class="section-title">Crave-Worthy Bites &amp; Shakes</h2>
+            </div>
+            <p class="section-desc" data-branch="right">Real homemade-style fast food. Filter by Veg or Non-Veg, pick a category, and build your order bag.</p>
+          </div>
+
+                    <div class="menu-controls">
+            <div class="controls-left" data-branch="left">
+              <div class="menu-view-switch" id="menu-view-switch" role="group" aria-label="Menu View Mode">
+                <button type="button" class="view-btn active" data-view="photos">Photo Highlights</button>
+                <button type="button" class="view-btn" data-view="full">Full Menu List (All 30)</button>
+              </div>
+
+              <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Menu Categories">
+                              </div>
+            </div>
+
+            <div class="filter-right" data-branch="right">
+              <div class="diet-filter-group" id="diet-filters" role="group" aria-label="Dietary Preference">
+                <button type="button" class="diet-pill active" data-diet="all">All</button>
+                <button type="button" class="diet-pill" data-diet="veg">
+                  <span class="diet-icon diet-veg" aria-hidden="true"><span></span></span> Veg
+                </button>
+                <button type="button" class="diet-pill" data-diet="nonveg">
+                  <span class="diet-icon diet-nonveg" aria-hidden="true"><span></span></span> Non-Veg
+                </button>
+              </div>
+
+              <div class="search-box">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="m21 21-4.3-4.3"/>
+                </svg>
+                <input type="search" id="menu-search" placeholder="Search vada pav, burger, shake..." aria-label="Search menu items" />
+              </div>
+            </div>
+          </div>
+
+                    <div class="menu-meta-wrap">
+            <div class="menu-meta" id="menu-meta" aria-live="polite"></div>
+          </div>
+
+                    <div class="menu-grid" id="menu-grid">
+                      </div>
+        </div>
+      </section>
+
+            <section class="combos-section" id="combos">
+        <div class="container combos-split-grid">
+          <div class="combos-copy branch-card" data-branch="left">
+            <span class="section-eyebrow">Save Big</span>
+            <h2>Hunger-Busting Value Combos</h2>
+            <p>Pair our signature burgers with crispy masala fries and a thick shake. Save up to ₹65 on every combo!</p>
+            <button type="button" class="btn btn-secondary" id="jump-to-combos-btn"><span>View Combos in Menu</span></button>
+          </div>
+          <div class="combos-cards branch-card" id="combos-preview" data-branch="right">
+                      </div>
+        </div>
+      </section>
+
+            <section class="story-section" id="story">
+        <div class="container story-grid">
+          <div class="story-visual editorial-stagger" data-branch="left">
+            <div class="story-card">
+              <div class="story-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                Sunita's Hygiene Promise
+              </div>
+              <h3>Home-Kitchen Cleanliness. Street-Food Soul.</h3>
+              <ul class="story-checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true"></span>
+                  Green-coded prep counter exclusively for Pure Veg dishes
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true"></span>
+                  Separate fryers &amp; grill plates for Non-Veg favourites
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true"></span>
+                  Fresh pav, buns, and hand-blended chutneys every morning
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true"></span>
+                  Zero artificial colours or reused frying oil
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="story-content editorial-offset" data-branch="right">
+            <div class="editorial-photo-frame">
+              <img src="wrap-roll.jpg" alt="Freshly grilled tandoori wraps" class="editorial-parallax-img" />
+            </div>
+            <span class="section-eyebrow hygiene-eyebrow">Hygiene &amp; Freshness</span>
+            <h2 class="section-title">Crafted with Care in Nerul West.</h2>
+            <p>
+              At <strong>Snack Bites by Sunita's Kitchen</strong>, every burger, vada pav, wrap, and milkshake is made the way you'd make it at home — with fresh ingredients, spotless counters, and generous portions.
+            </p>
+            <p>
+              Whether you're stopping by after college, grabbing an evening snack on Mata Amritanandamayi Marg, or ordering for the family, we keep things honest, warm, and super tasty.
+            </p>
+          </div>
+        </div>
+      </section>
+
+            <section class="visit-section" id="visit">
+        <div class="container visit-grid">
+          <div class="visit-card" data-branch="left">
+            <span class="section-eyebrow">Find Us in Navi Mumbai</span>
+            <h2>Snack Bites by Sunita's Kitchen</h2>
+            <p class="visit-address">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Mata Amritanandamayi Marg, NL-1 Type, Sector 10, Sector 8, Nerul West, Navi Mumbai, Maharashtra 400706
+            </p>
+            <div class="visit-details">
+              <div>
+                <strong>Phone / Order Line</strong>
+                <span><a href="tel:+918657634599">+91 86576 34599</a></span>
+              </div>
+              <div>
+                <strong>Service Options</strong>
+                <span>Dine-in &bull; Takeaway &bull; Local Delivery (Nerul)</span>
+              </div>
+              <div>
+                <strong>Directions</strong>
+                <a href="https://maps.app.goo.gl/Bjc44uT8nFpBJayD9" target="_blank" rel="noopener noreferrer" class="maps-link">Open in Google Maps &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-card editorial-offset" data-branch="right">
+            <span class="section-eyebrow">Nerul Regulars</span>
+            <h3>Why Locals Love Us</h3>
+            <blockquote class="review-quote">
+              “Proper homemade taste with zero compromise on cleanliness! Their Oreo &amp; Belgian Chocolate shakes and Crispy Paneer Smash are our weekend ritual.”
+              <footer>— Rohan M., Sector 10, Nerul</footer>
+            </blockquote>
+            <blockquote class="review-quote">
+              “Love that they have separate Veg and Non-Veg counters. The Vada Pav, Tandoori Momos, and Chicken Tikka Wrap always arrive piping hot.”
+              <footer>— Sneha P., Nerul West</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <img src="logo.jpg" alt="Snack Bites by Sunita's Kitchen Logo" class="footer-logo-img" />
+        <div class="footer-brand">
+          <strong>Snack Bites by Sunita's Kitchen</strong>
+          <span>Nerul West, Navi Mumbai &bull; +91 86576 34599</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#combos">Combos</a>
+        <a href="#story">Hygiene</a>
+        <a href="https://maps.app.goo.gl/Bjc44uT8nFpBJayD9" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year-span"></span> Snack Bites by Sunita's Kitchen. Made fresh daily.</p>
+    </div>
+    <div class="footer-oversized-mark" aria-hidden="true">SNACK BITES</div>
+  </footer>
+
+    <div class="floating-bag-bar" id="floating-bag-bar" hidden>
+    <div class="floating-bag-info">
+      <strong id="floating-bag-count">0 items</strong>
+      <span id="floating-bag-total">₹0</span>
+    </div>
+    <button type="button" class="btn btn-secondary btn-sm" id="floating-bag-btn"><span>View Bag &rarr;</span></button>
+  </div>
+
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your Order Bag" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <h2>Your Order Bag</h2>
+        <span class="cart-sub" id="cart-drawer-sub">0 items selected</span>
+      </div>
+      <button type="button" class="icon-close-btn" id="cart-close-btn" aria-label="Close order bag">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cart-items-container">
+          </div>
+
+    <div class="cart-footer" id="cart-footer" hidden>
+      <div class="promo-row">
+        <input type="text" id="promo-input" placeholder="Promo code (try SNACK10)" aria-label="Promo code" />
+        <button type="button" class="btn btn-secondary btn-sm" id="apply-promo-btn"><span>Apply</span></button>
+      </div>
+      <div class="promo-feedback" id="promo-feedback" aria-live="polite"></div>
+
+      <div class="notes-row">
+        <input type="text" id="order-notes" placeholder="Cooking notes (e.g., extra green chutney, less spicy)" aria-label="Cooking notes" />
+      </div>
+
+      <div class="bill-summary">
+        <div class="bill-line">
+          <span>Item Total</span>
+          <span id="bill-subtotal">₹0</span>
+        </div>
+        <div class="bill-line discount-line" id="bill-discount-row" hidden>
+          <span>Promo Discount (10%)</span>
+          <span id="bill-discount">-₹0</span>
+        </div>
+        <div class="bill-line">
+          <span>GST (5%)</span>
+          <span id="bill-tax">₹0</span>
+        </div>
+        <div class="bill-line bill-total">
+          <span>To Pay</span>
+          <span id="bill-total">₹0</span>
+        </div>
+      </div>
+
+      <div class="cart-cta-row">
+        <button type="button" class="btn btn-outline-danger btn-sm" id="clear-cart-btn"><span>Clear</span></button>
+        <button type="button" class="btn btn-primary btn-block" id="place-order-btn"><span>Place Order &bull; <span id="cta-total">₹0</span></span></button>
+      </div>
+    </div>
+  </aside>
+
+    <div class="modal-backdrop" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <img src="logo.jpg" alt="Snack Bites Logo" class="modal-logo-img" />
+      <h2 id="modal-title">Order Sent to Sunita's Kitchen!</h2>
+      <p class="modal-token">Order Token: <strong id="order-token">#SB-000</strong></p>
+      <p class="modal-desc" id="order-summary-text">Your food is being freshly prepared.</p>
+      <button type="button" class="btn btn-primary" id="close-modal-btn"><span>Awesome, Got It!</span></button>
+    </div>
+  </div>
+
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
